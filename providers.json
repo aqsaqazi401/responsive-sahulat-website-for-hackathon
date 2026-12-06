@@ -1,0 +1,40 @@
+
+[
+    {
+      "id": 1,
+      "name": "Ahmed Plumbing Services",
+      "service": "Plumbing",
+      "rating": 4.8
+    },
+    {
+      "id": 2,
+      "name": "Usman Electric Works",
+      "service": "Electrical",
+      "rating": 4.7
+    },
+    {
+      "id": 3,
+      "name": "Clean Home Experts",
+      "service": "Cleaning",
+      "rating": 4.9
+    },
+    {
+      "id": 4,
+      "name": "Cool Care AC Services",
+      "service": "AC Repair",
+      "rating": 4.6
+    },
+    {
+      "id": 5,
+      "name": "Ali Painting Services",
+      "service": "Painting",
+      "rating": 4.8
+    },
+    {
+      "id": 6,
+      "name": "Master Wood Works",
+      "service": "Carpentry",
+      "rating": 4.7
+    }
+  ]
+  
